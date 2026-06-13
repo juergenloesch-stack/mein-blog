@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kontakt - MeinBlog</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="index.html" class="logo">MeinBlog</a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">Ueber mich</a>
+        <a href="contact.html" class="active">Kontakt</a>
+      </div>
+      <button class="theme-toggle" id="themeToggle" aria-label="Dark Mode umschalten">
+        <span class="icon-sun">&#9788;</span>
+        <span class="icon-moon">&#9790;</span>
+      </button>
+    </nav>
+  </header>
+
+  <main class="page">
+    <h1>Kontakt</h1>
+    <p>Hast du eine Frage oder moechtest etwas loswerden? Schreib mir gerne eine Nachricht.</p>
+    <form class="contact-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+      <input type="text" name="name" placeholder="Dein Name" required>
+      <input type="email" name="email" placeholder="Deine E-Mail" required>
+      <textarea name="message" placeholder="Deine Nachricht..." required></textarea>
+      <button type="submit">Absenden</button>
+    </form>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 MeinBlog. Alle Rechte vorbehalten.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
